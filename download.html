@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Скачать Fang client</title>
+  <meta name="description" content="Загрузчик Fang client для Windows x64 и инструкция: аккаунт, ключ в Telegram, первый запуск.">
+  <meta name="theme-color" content="#07070a">
+  <link rel="icon" href="assets/fang.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try { document.documentElement.style.cssText = JSON.parse(localStorage.getItem("fang-theme")).css; } catch {}
+    // The browser may drop the transition between pages, for example in a background tab. The page opens anyway.
+    for (const name of ["pageswap", "pagereveal"]) addEventListener(name, ({ viewTransition }) => {
+      viewTransition?.ready.catch(() => {});
+      viewTransition?.finished.catch(() => {});
+    });
+  </script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="fang-fill" x1="0" y1="0" x2="0" y2="1"><stop class="stop-deep"/><stop class="stop-accent" offset=".85"/></linearGradient>
+      <path id="fang" d="M322 328C285 313 285 272 322 253 400 208 540 202 675 222 703 227 720 240 722 258 755 480 600 730 303 822 292 825 289 815 296 809 400 705 453 590 453 490 453 400 395 357 322 328Z"/>
+    </defs>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <div class="scene" aria-hidden="true">
+    <svg class="far" viewBox="270 190 480 650"><use href="#fang"/></svg>
+    <svg class="near" viewBox="270 190 480 650"><use href="#fang"/></svg>
+  </div>
+
+  <header class="header">
+    <a class="brand glass" data-refract href="index.html" aria-label="Fang client, на главную">
+      <span class="shine"></span><svg viewBox="196 206 624 624" aria-hidden="true"><use href="#fang"/></svg>Fang
+    </a>
+    <nav class="nav glass" data-refract aria-label="Разделы">
+      <span class="shine"></span><span class="drop"></span>
+      <a href="index.html">Главная</a>
+      <a href="index.html#modules">Модули</a>
+      <a href="index.html#themes">Темы</a>
+      <a href="support.html">Поддержка</a>
+    </nav>
+    <a class="button primary" href="download.html" aria-current="page">Скачать</a>
+  </header>
+
+  <main id="main">
+    <section class="inner wrap">
+      <h1>Скачать Fang</h1>
+      <p class="lead">Нужен только загрузчик. Клиент и остальные файлы он скачает сам.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/fangclient/Fang-client/releases/latest/download/FangLoader.exe" data-link="loader">Скачать FangLoader.exe</a>
+        <a class="button glass" data-refract href="https://t.me/FangClientLicense_Bot" data-link="bot"><span class="shine"></span>Открыть бота</a>
+      </div>
+      <dl class="facts">
+        <div><dt>Версия</dt><dd data-version>1.0.1</dd></div>
+        <div><dt>Система</dt><dd>Windows x64</dd></div>
+        <div><dt>Игра</dt><dd>Minecraft 26.2</dd></div>
+        <div><dt>Цена</dt><dd>Бесплатно</dd></div>
+      </dl>
+    </section>
+
+    <section class="section wrap" id="activation">
+      <h2 data-reveal>Первый запуск</h2>
+      <ol class="guide">
+        <li data-reveal><h3>Создай аккаунт</h3><div><p>Открой FangLoader.exe и выбери <kbd>2</kbd> «Регистрация». Ник: от 3 до 16 символов, латинские буквы, цифры и подчёркивание. Пароль: от 8 символов.</p></div></li>
+        <li data-reveal><h3>Открой ссылку на бота</h3><div><p>Выбери <kbd>5</kbd> «Лицензия · Telegram» и перейди по ссылке. В боте нажми «Старт» и прими правила.</p><p>Ссылка личная и действует 10 минут. Не пересылай её другим.</p></div></li>
+        <li data-reveal><h3>Вставь ключ</h3><div><p>Скопируй ключ из бота. Он начинается с FANG. Вставь его в загрузчик и нажми Enter.</p><p>Ключ привяжется к этому компьютеру.</p></div></li>
+        <li data-reveal><h3>Запусти игру</h3><div><p>Выбери <kbd>1</kbd> «Запустить». Загрузчик скачает файлы, проверит их и откроет Minecraft.</p><p>Память для игры меняется в пункте <kbd>3</kbd>.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="wrap ending-place">
+      <svg viewBox="270 190 480 650" aria-hidden="true"><use href="#fang"/></svg>
+      <div class="ending glass" data-refract data-reveal style="--rise:60px">
+        <span class="shine"></span>
+        <h2>Что-то не вышло?</h2>
+        <a class="button primary" href="support.html">Открыть ответы</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p class="quiet">Fang client, версия <span data-version>1.0.1</span></p>
+    <nav aria-label="Ссылки">
+      <a class="text-link" href="download.html">Скачать</a>
+      <a class="text-link" href="support.html">Поддержка</a>
+      <a class="text-link" href="https://t.me/FangClientLicense_Bot" data-link="bot">Бот с ключами</a>
+      <a class="text-link" data-link="channel" hidden>Telegram</a>
+      <a class="text-link" data-link="discord" hidden>Discord</a>
+    </nav>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/client-data.js"></script>
+  <script src="js/glass.js"></script>
+  <script src="js/motion.js"></script>
+</body>
+</html>
